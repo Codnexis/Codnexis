@@ -1,190 +1,133 @@
- &lt;!-- =============== PROFILE HEADER =============== --&gt;
+ &lt;div align="center"&gt;
 
-&lt;h1 align="center"&gt;👋 Hey, I'm Aryan Kasaudhan&lt;/h1&gt;
+# 👋 Hey, I'm Aryan Kasaudhan
 
-&lt;h3 align="center"&gt;💻 Web Developer | B.Tech CSE Student | Tech Enthusiast&lt;/h3&gt;
+### 💻 Web Developer | B.Tech CSE Student | Tech Enthusiast
 
-&lt;p align="center"&gt;
-  &lt;img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;pause=1000&amp;color=36BCF7&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Frontend+Web+Developer;B.Tech+Computer+Science+Student;Learning+and+Building+Every+Day;Turning+Ideas+Into+Real+Projects" /&gt;
-&lt;/p&gt;
+**Building Ideas. Creating Experiences. Exploring Technology.**
 
-&lt;p align="center"&gt;
-  &lt;img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0077B5,100:00C7B7&amp;height=150&amp;section=header" width="100%" /&gt;
-&lt;/p&gt;
+&lt;img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=21&amp;pause=1000&amp;color=00C7B7&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Frontend+Web+Developer;Computer+Science+Student;Exploring+AI+%26+Copilot;Learning+Something+New+Every+Day" alt="Typing SVG" /&gt;
 
-&lt;!-- =============== ABOUT ME =============== --&gt;
+&lt;img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0077B5,100:00C7B7&amp;height=120&amp;section=header" width="100%" /&gt;
 
-## 💫 About Me
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&amp;logo=instagram&amp;logoColor=white)](https://www.instagram.com/aryannkasaudhan)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&amp;logo=linkedin&amp;logoColor=white)](https://linkedin.com/in/aryan-kasaudhan-boss)
+[![X](https://img.shields.io/badge/X-000000?style=flat-square&amp;logo=x&amp;logoColor=white)](https://x.com/AyodhyaSarthi)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&amp;logo=gmail&amp;logoColor=white)](mailto:codnexiss@gmail.com)
 
-💻 I'm currently turning ideas into real-world web projects.
+</div>
 
-🤝 I'm looking to collaborate on Web Development, Open Source and Startup Projects.
+---
 
-🛠️ I'm interested in UI/UX Design, AI Integrations and Building Digital Products.
+## 👨‍💻 About Me
 
-🌱 I'm currently learning C Programming, JavaScript and modern web technologies.
+- 🎓 Pursuing **B.Tech in Computer Science & Engineering**
+- 🌐 Interested in **Web Development and UI/UX Design**
+- 🤖 Exploring **Artificial Intelligence and Microsoft Copilot**
+- 🌱 Currently learning **C Programming, JavaScript and modern web technologies**
+- 🚀 Building digital products and real-world projects
+- 🤝 Open to collaboration on Web Development and Open Source projects
 
-💬 Ask me about HTML, CSS, JavaScript, C and Web Development.
+---
 
-⚡ Fun fact: I love turning ideas into real products and launching them on the internet.
+## 🛠️ Tech Stack
 
-🎓 Pursuing B.Tech in Computer Science &amp; Engineering.
+### Programming Languages
 
-&lt;!-- =============== SOCIALS =============== --&gt;
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&amp;logo=c&amp;logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black)
+![C Sharp](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&amp;logo=csharp&amp;logoColor=white)
 
-## 🌐 Connect With Me
+### Frontend Development
 
-&lt;p align="left"&gt;
-  &lt;a href="https://www.instagram.com/aryannkasaudhan" target="_blank"&gt;
-    &lt;img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" /&gt;
-  &lt;/a&gt;
-  &lt;a href="https://linkedin.com/in/aryan-kasaudhan-boss" target="_blank"&gt;
-    &lt;img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /&gt;
-  &lt;/a&gt;
-  &lt;a href="https://x.com/AyodhyaSarthi" target="_blank"&gt;
-    &lt;img src="https://img.shields.io/badge/X-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white" /&gt;
-  &lt;/a&gt;
-  &lt;a href="mailto:codnexiss@gmail.com"&gt;
-    &lt;img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /&gt;
-  &lt;/a&gt;
-&lt;/p&gt;
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white)
 
-&lt;!-- =============== TECH STACK =============== --&gt;
+### Tools & Platforms
 
-## 💻 Tech Stack
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&amp;logo=netlify&amp;logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&amp;logo=vercel&amp;logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&amp;logo=amazonaws&amp;logoColor=white)
 
-### 👨‍💻 Programming Languages
+### AI & Productivity
 
-&lt;p&gt;
-  &lt;img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&amp;logo=c&amp;logoColor=white" /&gt;
-  &lt;img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" /&gt;
-&lt;/p&gt;
+![Microsoft Copilot](https://img.shields.io/badge/Microsoft_Copilot-258FFA?style=for-the-badge&amp;logo=microsoftcopilot&amp;logoColor=white)
+![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge&amp;logo=microsoftoffice&amp;logoColor=white)
+![AI](https://img.shields.io/badge/Artificial_Intelligence-7B61FF?style=for-the-badge&amp;logoColor=white)
 
-### 🌐 Frontend Development
-
-&lt;p&gt;
-  &lt;img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" /&gt;
-  &lt;img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white" /&gt;
-&lt;/p&gt;
-
-### 🤖 AI &amp; Productivity
-
-&lt;p&gt;
-  &lt;img src="https://img.shields.io/badge/Microsoft_Copilot-258FFA?style=for-the-badge&amp;logo=microsoftcopilot&amp;logoColor=white" /&gt;
-  &lt;img src="https://img.shields.io/badge/Artificial_Intelligence-7B61FF?style=for-the-badge&amp;logo=ai&amp;logoColor=white" /&gt;
-  &lt;img src="https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge&amp;logo=microsoftoffice&amp;logoColor=white" /&gt;
-&lt;/p&gt;
-
-### 🛠️ Tools &amp; Platforms
-
-&lt;p&gt;
-  &lt;img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" /&gt;
-  &lt;img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&amp;logo=netlify&amp;logoColor=white" /&gt;
-  &lt;img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" /&gt;
-  &lt;img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&amp;logo=amazonaws&amp;logoColor=white" /&gt;
-  &lt;img src="https://img.shields.io/badge/Glitch-3333FF?style=for-the-badge&amp;logo=glitch&amp;logoColor=white" /&gt;
-&lt;/p&gt;
-
-&lt;!-- =============== MICROSOFT LEARN ACHIEVEMENTS =============== --&gt;
+---
 
 ## 🏆 Microsoft Learn Achievements
 
-I'm continuously expanding my knowledge through Microsoft Learn and improving my technical and productivity skills.
+Continuously learning and developing my technical and productivity skills through Microsoft Learn.
 
-### 🎓 Learning &amp; Achievements
+| Achievement | Area |
+|---|---|
+| 🏅 Microsoft Productivity Accreditation 2026 | Productivity |
+| 🤖 Microsoft Copilot Learning | AI & Copilot |
+| 🧠 Artificial Intelligence Learning | AI |
+| 📊 Microsoft Office Learning | Productivity |
+| 💻 C# Fundamentals Learning | Programming |
 
-- 🏅 Microsoft Productivity Accreditation 2026
-- 🤖 Microsoft Copilot Learning Modules
-- 🧠 Artificial Intelligence (AI) Learning
-- 📊 Microsoft Office &amp; Productivity Learning
-- 💻 C# Programming Fundamentals
+**Explore Microsoft Learn:**
 
-### 📚 Areas of Learning
+[![Microsoft Learn](https://img.shields.io/badge/Explore_My_Microsoft_Learn_Profile-258FFA?style=for-the-badge&amp;logo=microsoft&amp;logoColor=white)](https://learn.microsoft.com/en-us/users/)
 
-&lt;p&gt;
-  &lt;img src="https://img.shields.io/badge/Microsoft_Learn-258FFA?style=for-the-badge&amp;logo=microsoft&amp;logoColor=white" /&gt;
-  &lt;img src="https://img.shields.io/badge/Copilot-AI-7B61FF?style=for-the-badge&amp;logo=microsoftcopilot&amp;logoColor=white" /&gt;
-  &lt;img src="https://img.shields.io/badge/Artificial_Intelligence-Learning-8A2BE2?style=for-the-badge" /&gt;
-  &lt;img src="https://img.shields.io/badge/C%23-Programming-512BD4?style=for-the-badge&amp;logo=csharp&amp;logoColor=white" /&gt;
-&lt;/p&gt;
-
-🔗 **Explore my Microsoft Learn profile:**
-
-[Microsoft Learn Profile](https://learn.microsoft.com/en-us/users/)
-
-*Note: These are learning achievements and module completions, not necessarily Microsoft certification exams.*
-
-&lt;!-- =============== PROJECTS =============== --&gt;
+---
 
 ## 🚀 Featured Projects
 
 | Project | Description |
 |---|---|
-| 🌍 AyodhyaSarthi | Your Digital Travel Companion For Ayodhya |
-| 🏛️ Ayodhya Heritage | Exploring Ayodhya's Heritage and Culture |
-| 🎓 MMYRV Connect | A Student-Focused Digital Project |
-| 🎮 Snake Game | A Classic Browser-Based Game |
-| 💻 WebDev Gurukul | Web Development Learning Initiative |
+| 🌍 **AyodhyaSarthi** | Your Digital Travel Companion for Ayodhya |
+| 🏛️ **Ayodhya Heritage** | Exploring Ayodhya's Heritage and Culture |
+| 🎓 **MMYRV Connect** | A Student-Focused Digital Project |
+| 🎮 **Snake Game** | A Classic Browser-Based Game |
+| 💻 **WebDev Gurukul** | Web Development Learning Initiative |
 
-&lt;!-- =============== GITHUB STATS =============== --&gt;
+---
 
 ## 📊 GitHub Statistics
 
-&lt;p align="center"&gt;
-  &lt;img src="https://github-readme-stats.vercel.app/api?username=Codnexis&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;include_all_commits=false" height="165" /&gt;
-  &lt;img src="https://streak-stats.demolab.com/?user=Codnexis&amp;theme=tokyonight&amp;hide_border=true" height="165" /&gt;
-&lt;/p&gt;
+&lt;div align="center"&gt;
 
-&lt;p align="center"&gt;
-  &lt;img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Codnexis&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" /&gt;
-&lt;/p&gt;
+&lt;img width="49%" src="https://github-readme-stats.vercel.app/api?username=Codnexis&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;rank_icon=github" /&gt;
+&lt;img width="49%" src="https://streak-stats.demolab.com?user=Codnexis&amp;theme=tokyonight&amp;hide_border=true" /&gt;
 
-&lt;!-- =============== CONTRIBUTION ACTIVITY =============== --&gt;
+&lt;br/&gt;&lt;br/&gt;
 
-## 📈 Contribution Activity
+&lt;img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Codnexis&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" /&gt;
 
-&lt;p align="center"&gt;
-  &lt;img src="https://github-readme-activity-graph.vercel.app/graph?username=Codnexis&amp;theme=tokyo-night&amp;hide_border=true" width="100%" /&gt;
-&lt;/p&gt;
+&lt;/div&gt;
 
-&lt;!-- =============== DEVELOPER QUOTE =============== --&gt;
+---
 
-## ✍️ Random Developer Quote
+## 📈 Contribution Graph
 
-&lt;p align="center"&gt;
-  &lt;img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=radical" width="100%" /&gt;
-&lt;/p&gt;
+&lt;div align="center"&gt;
 
-&lt;!-- =============== TOP CONTRIBUTED REPO =============== --&gt;
+&lt;img src="https://github-readme-activity-graph.vercel.app/graph?username=Codnexis&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true" width="100%" /&gt;
 
-## 🔝 Top Contributed Repositories
+&lt;/div&gt;
 
-&lt;p align="center"&gt;
-  &lt;img src="https://github-contributor-stats.vercel.app/api?username=Codnexis&amp;limit=5&amp;theme=dark&amp;combine_all_yearly_contributions=true" width="100%" /&gt;
-&lt;/p&gt;
+---
 
-&lt;!-- =============== PROFILE VISITORS =============== --&gt;
+## 💬 Developer Quote
 
-## 👀 Profile Visitors
+&lt;div align="center"&gt;
 
-&lt;p align="center"&gt;
-  &lt;a href="https://visitcount.itsvg.in"&gt;
-    &lt;img src="https://komarev.com/ghpvc/?username=Codnexis&amp;icon=0&amp;color=0077B5&amp;style=for-the-badge" /&gt;
-  &lt;/a&gt;
-&lt;/p&gt;
+&lt;img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=tokyonight" width="100%" /&gt;
 
-&lt;!-- =============== FOOTER =============== --&gt;
+&lt;br/&gt;&lt;br/&gt;
 
-&lt;p align="center"&gt;
-  &lt;img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0077B5,100:00C7B7&amp;height=100&amp;section=footer" width="100%" /&gt;
-&lt;/p&gt;
+### 💡 Code. Create. Innovate. Repeat.
 
-&lt;h3 align="center"&gt;💻 Code • Create • Innovate • Repeat&lt;/h3&gt;
+*Turning Ideas Into Digital Reality.*
 
-&lt;p align="center"&gt;
-  &lt;i&gt;Turning Ideas Into Digital Reality.&lt;/i&gt;
-&lt;/p&gt;
+⭐ **Thanks for visiting my profile!**
 
-&lt;p align="center"&gt;
-  ⭐ Thanks for visiting my GitHub profile!
-&lt;/p&gt;
+&lt;img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0077B5,100:00C7B7&amp;height=100&amp;section=footer" width="100%" /&gt;
+
+&lt;/div&gt;
